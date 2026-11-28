@@ -122,6 +122,7 @@ if (dac.channels() < 2) {
     <<< "eDhol requires two output audio channels." >>>;
     me.exit();
 }
+
 for (0 => int i; i < 2; i++) drums[i].setup(i);
 spork ~ updateEffects();
 
